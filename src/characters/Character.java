@@ -1,4 +1,5 @@
 package characters;
+import enemies.Enemy;
 
 public class Character {
     /*these are private so can not eveyone can modify it from anywhere. 
@@ -44,7 +45,8 @@ public class Character {
         return health>0;
     }
 
-    public void attack(Character enemy){
+    /*by this method charcater can attack enemy */
+    public void attack(Enemy enemy){
         enemy.takeDamage(attackPower);
     }
 }

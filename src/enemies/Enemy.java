@@ -1,5 +1,7 @@
 package enemies;
 
+import characters.Character;
+
 public class Enemy {
     private String name;
     private int health;
@@ -30,5 +32,10 @@ public class Enemy {
 
     public boolean isAlive(){
         return health>0;
+    }
+
+    /*by this method enemy will be able to attack character*/
+    public void attack(Character character){
+        character.takeDamage(attackPower);
     }
 }
